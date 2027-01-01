@@ -13,12 +13,19 @@ This repository shares my personal Hackintosh configuration and provides a refer
 
 | Component | Model |
 | CPU | AMD Ryzen 7 9700X |
+
 | Motherboard | BIOSTAR B650MP-E PRO |
+
 | GPU | Gigabyte GeForce RTX 3070 Vision OC 8G |
+
 | Memory | DDR5 6000MHz 16GB × 2 |
+
 | Storage | Samsung PM9A1 1TB NVMe SSD |
+
 | Wi-Fi / Bluetooth | Intel AX210 |
+
 | Ethernet | Realtek 2.5GbE |
+
 | Audio | Realtek ALC897 |
 
 ## Bootloader
